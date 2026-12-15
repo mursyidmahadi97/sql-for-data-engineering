@@ -1,0 +1,891 @@
+2026-11-07 08:35:32.734 GMT [13016] LOG:  syntax error in file "C:/Users/User/myproject/sqlde/pgdata/postgresql.conf" line 890, near token ""
+2026-11-07 08:35:32.735 GMT [13016] LOG:  syntax error in file "C:/Users/User/myproject/sqlde/pgdata/postgresql.conf" line 891, near token ""
+2026-11-07 08:35:32.735 GMT [13016] LOG:  syntax error in file "C:/Users/User/myproject/sqlde/pgdata/postgresql.conf" line 892, near token ""
+2026-11-07 08:35:32.735 GMT [13016] FATAL:  configuration file "C:/Users/User/myproject/sqlde/pgdata/postgresql.conf" contains errors
+2026-11-07 16:42:52.017 +08 [20376] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-07 16:42:52.042 +08 [20376] LOG:  could not bind IPv6 address "::1": Permission denied
+2026-11-07 16:42:52.043 +08 [20376] LOG:  could not bind IPv4 address "127.0.0.1": Permission denied
+2026-11-07 16:42:52.043 +08 [20376] WARNING:  could not create listen socket for "localhost"
+2026-11-07 16:42:52.043 +08 [20376] FATAL:  could not create any TCP/IP sockets
+2026-11-07 16:42:52.047 +08 [20376] LOG:  database system is shut down
+2026-11-14 14:55:56.448 GMT [17760] LOG:  syntax error in file "C:/Users/User/myproject/sqlde/pgdata/postgresql.conf" line 891, near token ""
+2026-11-14 14:55:56.448 GMT [17760] LOG:  syntax error in file "C:/Users/User/myproject/sqlde/pgdata/postgresql.conf" line 892, near token ""
+2026-11-14 14:55:56.448 GMT [17760] LOG:  syntax error in file "C:/Users/User/myproject/sqlde/pgdata/postgresql.conf" line 893, near token ""
+2026-11-14 14:55:56.448 GMT [17760] FATAL:  configuration file "C:/Users/User/myproject/sqlde/pgdata/postgresql.conf" contains errors
+2026-11-14 23:05:26.422 +08 [5016] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-14 23:05:26.445 +08 [5016] LOG:  could not bind IPv6 address "::1": Permission denied
+2026-11-14 23:05:26.445 +08 [5016] LOG:  could not bind IPv4 address "127.0.0.1": Permission denied
+2026-11-14 23:05:26.445 +08 [5016] WARNING:  could not create listen socket for "localhost"
+2026-11-14 23:05:26.445 +08 [5016] FATAL:  could not create any TCP/IP sockets
+2026-11-14 23:05:26.449 +08 [5016] LOG:  database system is shut down
+2026-11-14 23:07:06.328 +08 [17256] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-14 23:07:06.338 +08 [17256] LOG:  could not bind IPv6 address "::1": Permission denied
+2026-11-14 23:07:06.338 +08 [17256] LOG:  could not bind IPv4 address "127.0.0.1": Permission denied
+2026-11-14 23:07:06.338 +08 [17256] WARNING:  could not create listen socket for "localhost"
+2026-11-14 23:07:06.339 +08 [17256] FATAL:  could not create any TCP/IP sockets
+2026-11-14 23:07:06.344 +08 [17256] LOG:  database system is shut down
+2026-11-14 23:08:13.457 +08 [12284] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-14 23:08:13.467 +08 [12284] LOG:  could not bind IPv6 address "::1": Permission denied
+2026-11-14 23:08:13.467 +08 [12284] LOG:  could not bind IPv4 address "127.0.0.1": Permission denied
+2026-11-14 23:08:13.467 +08 [12284] WARNING:  could not create listen socket for "localhost"
+2026-11-14 23:08:13.467 +08 [12284] FATAL:  could not create any TCP/IP sockets
+2026-11-14 23:08:13.471 +08 [12284] LOG:  database system is shut down
+2026-11-14 23:13:06.279 +08 [11288] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-14 23:13:06.292 +08 [11288] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-14 23:13:06.292 +08 [11288] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-14 23:13:06.541 +08 [9660] LOG:  database system was shut down at 2026-11-07 16:42:46 +08
+2026-11-14 23:13:06.584 +08 [11288] LOG:  database system is ready to accept connections
+2026-11-14 23:18:06.536 +08 [17348] LOG:  checkpoint starting: time
+2026-11-14 23:18:10.483 +08 [17348] LOG:  checkpoint complete: wrote 35 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.871 s, sync=0.025 s, total=3.957 s; sync files=11, longest=0.004 s, average=0.003 s; distance=267 kB, estimate=267 kB; lsn=0/182B388, redo lsn=0/182B330
+2026-11-14 23:53:06.582 +08 [17348] LOG:  checkpoint starting: time
+2026-11-14 23:53:30.935 +08 [10048] ERROR:  database "shop" already exists
+2026-11-14 23:53:30.935 +08 [10048] STATEMENT:  CREATE DATABASE shop;
+2026-11-14 23:54:55.797 +08 [17348] LOG:  checkpoint complete: wrote 988 buffers (6.0%), wrote 1 SLRU buffers; 1 WAL file(s) added, 0 removed, 0 recycled; write=108.652 s, sync=0.206 s, total=109.219 s; sync files=302, longest=0.003 s, average=0.001 s; distance=4689 kB, estimate=4689 kB; lsn=0/1CBFCF0, redo lsn=0/1CBF8C8
+2026-11-14 23:55:20.811 +08 [10632] ERROR:  syntax error at or near "(" at character 40
+2026-11-14 23:55:20.811 +08 [10632] STATEMENT:  SELECT current_database(), current_user(), now()
+2026-11-15 00:11:55.567 +08 [11288] LOG:  background worker "logical replication launcher" (PID 17720) was terminated by exception 0xC000013A
+2026-11-15 00:11:55.567 +08 [11288] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 00:11:55.571 +08 [11288] LOG:  terminating any other active server processes
+2026-11-15 00:11:55.717 +08 [11288] LOG:  received fast shutdown request
+2026-11-15 00:20:56.472 +08 [7324] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 00:20:56.488 +08 [7324] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 00:20:56.488 +08 [7324] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 00:20:56.883 +08 [18444] LOG:  database system was interrupted; last known up at 2026-11-14 23:54:55 +08
+2026-11-15 00:21:02.167 +08 [18444] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 00:21:02.183 +08 [18444] LOG:  redo starts at 0/1CBF8C8
+2026-11-15 00:21:02.185 +08 [18444] LOG:  invalid record length at 0/1CBFDA0: expected at least 24, got 0
+2026-11-15 00:21:02.186 +08 [18444] LOG:  redo done at 0/1CBFD68 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 00:21:02.200 +08 [19568] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 00:21:02.232 +08 [19568] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.012 s, sync=0.006 s, total=0.034 s; sync files=3, longest=0.003 s, average=0.002 s; distance=1 kB, estimate=1 kB; lsn=0/1CBFDA0, redo lsn=0/1CBFDA0
+2026-11-15 00:21:02.261 +08 [7324] LOG:  database system is ready to accept connections
+2026-11-15 00:25:27.460 +08 [7324] LOG:  background worker "logical replication launcher" (PID 16368) was terminated by exception 0xC000013A
+2026-11-15 00:25:27.460 +08 [7324] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 00:25:27.461 +08 [7324] LOG:  terminating any other active server processes
+2026-11-15 00:25:27.493 +08 [7324] LOG:  received fast shutdown request
+2026-11-15 00:26:01.862 +08 [17724] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 00:26:01.879 +08 [17724] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 00:26:01.879 +08 [17724] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 00:26:02.114 +08 [11948] LOG:  database system was interrupted; last known up at 2026-11-15 00:21:02 +08
+2026-11-15 00:26:03.733 +08 [11948] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 00:26:03.742 +08 [11948] LOG:  redo starts at 0/1CBFE18
+2026-11-15 00:26:03.742 +08 [11948] LOG:  invalid record length at 0/1CBFE50: expected at least 24, got 0
+2026-11-15 00:26:03.742 +08 [11948] LOG:  redo done at 0/1CBFE18 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 00:26:03.766 +08 [7440] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 00:26:03.798 +08 [7440] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.011 s, total=0.044 s; sync files=2, longest=0.008 s, average=0.006 s; distance=0 kB, estimate=0 kB; lsn=0/1CBFE50, redo lsn=0/1CBFE50
+2026-11-15 00:26:03.833 +08 [17724] LOG:  database system is ready to accept connections
+2026-11-15 00:28:12.363 +08 [17724] LOG:  client backend (PID 3116) was terminated by exception 0xC000013A
+2026-11-15 00:28:12.363 +08 [17724] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 00:28:12.363 +08 [17724] LOG:  terminating any other active server processes
+2026-11-15 00:28:12.389 +08 [17724] LOG:  received fast shutdown request
+2026-11-15 00:29:18.926 +08 [18792] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 00:29:18.937 +08 [18792] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 00:29:18.937 +08 [18792] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 00:29:19.138 +08 [16112] LOG:  database system was interrupted; last known up at 2026-11-15 00:26:03 +08
+2026-11-15 00:29:20.379 +08 [16112] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 00:29:20.391 +08 [16112] LOG:  redo starts at 0/1CBFEC8
+2026-11-15 00:29:20.392 +08 [16112] LOG:  invalid record length at 0/1CBFF00: expected at least 24, got 0
+2026-11-15 00:29:20.392 +08 [16112] LOG:  redo done at 0/1CBFEC8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 00:29:20.406 +08 [9316] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 00:29:20.435 +08 [9316] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.004 s, total=0.032 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1CBFF00, redo lsn=0/1CBFF00
+2026-11-15 00:29:20.469 +08 [18792] LOG:  database system is ready to accept connections
+2026-11-15 00:30:19.947 +08 [12508] ERROR:  database "shop" already exists
+2026-11-15 00:30:19.947 +08 [12508] STATEMENT:  CREATE DATABASE shop;
+2026-11-15 00:41:40.895 +08 [18792] LOG:  background worker "logical replication launcher" (PID 2536) was terminated by exception 0xC000013A
+2026-11-15 00:41:40.895 +08 [18792] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 00:41:40.899 +08 [18792] LOG:  terminating any other active server processes
+2026-11-15 00:42:03.044 +08 [15352] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 00:42:03.070 +08 [15352] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 00:42:03.070 +08 [15352] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 00:42:03.431 +08 [11956] LOG:  database system was interrupted; last known up at 2026-11-15 00:29:20 +08
+2026-11-15 00:42:05.314 +08 [11956] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 00:42:05.323 +08 [11956] LOG:  redo starts at 0/1CBFF78
+2026-11-15 00:42:05.324 +08 [11956] LOG:  invalid record length at 0/1CBFFB0: expected at least 24, got 0
+2026-11-15 00:42:05.324 +08 [11956] LOG:  redo done at 0/1CBFF78 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 00:42:05.346 +08 [3168] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 00:42:05.371 +08 [3168] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.004 s, total=0.037 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1CBFFB0, redo lsn=0/1CBFFB0
+2026-11-15 00:42:05.390 +08 [15352] LOG:  database system is ready to accept connections
+2026-11-15 00:49:23.102 +08 [15352] LOG:  background worker "logical replication launcher" (PID 16164) was terminated by exception 0xC000013A
+2026-11-15 00:49:23.102 +08 [15352] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 00:49:23.105 +08 [15352] LOG:  terminating any other active server processes
+2026-11-15 00:49:23.132 +08 [15352] LOG:  all server processes terminated; reinitializing
+2026-11-15 00:52:03.725 +08 [8596] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 00:52:03.737 +08 [8596] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 00:52:03.738 +08 [8596] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 00:52:03.906 +08 [16736] LOG:  database system was interrupted; last known up at 2026-11-15 00:42:05 +08
+2026-11-15 00:52:13.931 +08 [16736] LOG:  syncing data directory (fsync), elapsed time: 10.02 s, current path: ./base/1/2617_fsm
+2026-11-15 00:52:17.732 +08 [16736] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 00:52:17.743 +08 [16736] LOG:  redo starts at 0/1CC0040
+2026-11-15 00:52:17.743 +08 [16736] LOG:  invalid record length at 0/1CC0078: expected at least 24, got 0
+2026-11-15 00:52:17.743 +08 [16736] LOG:  redo done at 0/1CC0040 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 00:52:17.765 +08 [16916] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 00:52:17.793 +08 [16916] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.005 s, total=0.040 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/1CC0078, redo lsn=0/1CC0078
+2026-11-15 00:52:17.835 +08 [8596] LOG:  database system is ready to accept connections
+2026-11-15 00:53:42.135 +08 [8596] LOG:  autovacuum launcher process (PID 8852) was terminated by exception 0xC000013A
+2026-11-15 00:53:42.135 +08 [8596] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 00:53:42.136 +08 [8596] LOG:  terminating any other active server processes
+2026-11-15 08:42:55.776 +08 [15432] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 08:42:55.785 +08 [15432] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 08:42:55.785 +08 [15432] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 08:42:56.019 +08 [10288] LOG:  database system was shut down at 2026-11-15 08:42:11 +08
+2026-11-15 08:42:56.041 +08 [15432] LOG:  database system is ready to accept connections
+2026-11-15 08:47:55.974 +08 [13480] LOG:  checkpoint starting: time
+2026-11-15 08:47:56.028 +08 [13480] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.018 s, sync=0.015 s, total=0.056 s; sync files=2, longest=0.011 s, average=0.008 s; distance=0 kB, estimate=0 kB; lsn=0/1CC0390, redo lsn=0/1CC0338
+2026-11-15 08:57:05.270 +08 [16112] ERROR:  syntax error at or near ")" at character 143
+2026-11-15 08:57:05.270 +08 [16112] STATEMENT:  CREATE TABLE customers (
+	    customer_id INT PRIMARY KEY,
+	    name TEXT NOT NULL,
+	    city TEXT NOT NULL,
+	    signup_date DATE NOT NULL,
+	);
+2026-11-15 08:57:05.298 +08 [16112] ERROR:  syntax error at or near "PRIMARY_KEY" at character 46
+2026-11-15 08:57:05.298 +08 [16112] STATEMENT:  CREATE TABLE products (
+	    product_id TEXT PRIMARY_KEY,
+	    name TEXT NOT NULL,
+	    category TEXT NOT NULL,
+	    price NUMERIC(10,2) NOT NULL
+	);
+2026-11-15 08:57:55.058 +08 [13480] LOG:  checkpoint starting: time
+2026-11-15 08:57:59.171 +08 [13480] LOG:  checkpoint complete: wrote 36 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.975 s, sync=0.067 s, total=4.114 s; sync files=35, longest=0.015 s, average=0.002 s; distance=210 kB, estimate=210 kB; lsn=0/1CF5590, redo lsn=0/1CF4EC8
+2026-11-15 08:58:04.345 +08 [16324] ERROR:  syntax error at or near "PRIMARY_KEY" at character 46
+2026-11-15 08:58:04.345 +08 [16324] STATEMENT:  CREATE TABLE products (
+	    product_id TEXT PRIMARY_KEY,
+	    name TEXT NOT NULL,
+	    category TEXT NOT NULL,
+	    price NUMERIC(10,2) NOT NULL
+	);
+2026-11-15 09:02:55.200 +08 [13480] LOG:  checkpoint starting: time
+2026-11-15 09:03:00.937 +08 [13480] LOG:  checkpoint complete: wrote 51 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.620 s, sync=0.079 s, total=5.739 s; sync files=50, longest=0.006 s, average=0.002 s; distance=372 kB, estimate=372 kB; lsn=0/1D522D8, redo lsn=0/1D52248
+2026-11-15 09:33:18.335 +08 [11152] ERROR:  INSERT has more expressions than target columns at character 362
+2026-11-15 09:33:18.335 +08 [11152] STATEMENT:  INSERT INTO orders
+	SELECT i,
+	    CASE WHEN random() < 0.03 THEN NULL
+	        ELSE 1 + floor(random() * 180)::int END,
+	    'P0' || (1 + floor(random() * 4)::int),
+	    CASE WHEN random() < 0.02 THEN NULL
+	        ELSE 1 + floor(random() * 5)::int END,
+	    (ARRAY['placed', 'shipped', 'delivered', 'cancelled'])
+	        [1 + floor(random() * 4)::int],
+	    date_trunc('second', TIMESTAMPTZ '2026-01-01' + random() * INTERVAL '270 days')
+	FROM generate_series(1, 5000) AS i;
+2026-11-15 09:37:56.012 +08 [13480] LOG:  checkpoint starting: time
+2026-11-15 09:37:57.903 +08 [13480] LOG:  checkpoint complete: wrote 16 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.786 s, sync=0.053 s, total=1.903 s; sync files=13, longest=0.040 s, average=0.005 s; distance=87 kB, estimate=344 kB; lsn=0/1D68180, redo lsn=0/1D68128
+2026-11-15 09:39:02.034 +08 [9668] ERROR:  duplicate key value violates unique constraint "products_pkey"
+2026-11-15 09:39:02.034 +08 [9668] DETAIL:  Key (product_id)=(P01) already exists.
+2026-11-15 09:39:02.034 +08 [9668] STATEMENT:  INSERT INTO products values
+	    ('P01', 'Keyboard', 'accessories', 49.00),
+	    ('P02', 'Mouse', 'accessories', 19.50),
+	    ('P03', 'Monitor', 'display', 189.00),
+	    ('P04', 'Headset', 'audio', 59.00),
+	    ('P05', 'Webcam', 'video', 74.00);
+2026-11-15 09:39:02.060 +08 [9668] ERROR:  duplicate key value violates unique constraint "customers_pkey"
+2026-11-15 09:39:02.060 +08 [9668] DETAIL:  Key (customer_id)=(1) already exists.
+2026-11-15 09:39:02.060 +08 [9668] STATEMENT:  INSERT INTO customers
+	SELECT i,
+	    'Customer ' || i,
+	    (ARRAY['Lahore', 'Austin', 'Berlin', 'Nairobi', 'Lima'])
+	        [1 + floor(random() * 5)::int],
+	    DATE '2025-01-01' + floor(random() * 365)::int
+	FROM generate_series(1,200) AS i;
+2026-11-15 09:39:02.077 +08 [9668] ERROR:  INSERT has more expressions than target columns at character 362
+2026-11-15 09:39:02.077 +08 [9668] STATEMENT:  INSERT INTO orders
+	SELECT i,
+	    CASE WHEN random() < 0.03 THEN NULL
+	        ELSE 1 + floor(random() * 180)::int END,
+	    'P0' || (1 + floor(random() * 4)::int),
+	    CASE WHEN random() < 0.02 THEN NULL
+	        ELSE 1 + floor(random() * 5)::int END,
+	    (ARRAY['placed', 'shipped', 'delivered', 'cancelled'])
+	        [1 + floor(random() * 4)::int],
+	    date_trunc('second', TIMESTAMPTZ '2026-01-01' 
+	        + random() * INTERVAL '270 days')
+	FROM generate_series(1, 5000) AS i;
+2026-11-15 09:40:00.249 +08 [2548] ERROR:  INSERT has more expressions than target columns at character 362
+2026-11-15 09:40:00.249 +08 [2548] STATEMENT:  INSERT INTO orders
+	SELECT i,
+	    CASE WHEN random() < 0.03 THEN NULL
+	        ELSE 1 + floor(random() * 180)::int END,
+	    'P0' || (1 + floor(random() * 4)::int),
+	    CASE WHEN random() < 0.02 THEN NULL
+	        ELSE 1 + floor(random() * 5)::int END,
+	    (ARRAY['placed', 'shipped', 'delivered', 'cancelled'])
+	        [1 + floor(random() * 4)::int],
+	    date_trunc('second', TIMESTAMPTZ '2026-01-01' 
+	        + random() * INTERVAL '270 days')
+	FROM generate_series(1, 5000) AS i;
+2026-11-15 09:42:56.914 +08 [13480] LOG:  checkpoint starting: time
+2026-11-15 09:43:02.777 +08 [13480] LOG:  checkpoint complete: wrote 52 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.781 s, sync=0.055 s, total=5.865 s; sync files=40, longest=0.005 s, average=0.002 s; distance=331 kB, estimate=343 kB; lsn=0/1DBAFC8, redo lsn=0/1DBAF70
+2026-11-15 09:47:56.785 +08 [13480] LOG:  checkpoint starting: time
+2026-11-15 09:47:57.156 +08 [13480] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.337 s, sync=0.005 s, total=0.372 s; sync files=3, longest=0.002 s, average=0.002 s; distance=14 kB, estimate=310 kB; lsn=0/1DBEAF0, redo lsn=0/1DBEA98
+2026-11-15 10:07:56.220 +08 [13480] LOG:  checkpoint starting: time
+2026-11-15 10:08:11.988 +08 [13480] LOG:  checkpoint complete: wrote 141 buffers (0.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=15.570 s, sync=0.076 s, total=15.777 s; sync files=44, longest=0.027 s, average=0.002 s; distance=1355 kB, estimate=1355 kB; lsn=0/1F118D8, redo lsn=0/1F11848
+2026-11-15 10:12:56.997 +08 [13480] LOG:  checkpoint starting: time
+2026-11-15 10:12:57.130 +08 [13480] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.108 s, sync=0.002 s, total=0.134 s; sync files=1, longest=0.002 s, average=0.002 s; distance=8 kB, estimate=1220 kB; lsn=0/1F139C8, redo lsn=0/1F13970
+2026-11-15 10:13:24.370 +08 [15432] LOG:  client backend (PID 4940) was terminated by exception 0xC000013A
+2026-11-15 10:13:24.370 +08 [15432] DETAIL:  Failed process was running: SELECT (SELECT COUNT(*) FROM customers) FROM customers, (SELECT COUNT(*) FROM orders) AS orders
+2026-11-15 10:13:24.370 +08 [15432] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 10:13:24.370 +08 [15432] LOG:  terminating any other active server processes
+2026-11-15 10:13:24.470 +08 [15432] LOG:  all server processes terminated; reinitializing
+^C2026-11-15 10:14:09.332 +08 [8880] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 10:14:09.343 +08 [8880] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 10:14:09.343 +08 [8880] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 10:14:09.546 +08 [14228] LOG:  database system was interrupted; last known up at 2026-11-15 10:12:57 +08
+2026-11-15 10:14:14.437 +08 [14228] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 10:14:14.449 +08 [14228] LOG:  redo starts at 0/1F13970
+2026-11-15 10:14:14.449 +08 [14228] LOG:  invalid record length at 0/1F13A78: expected at least 24, got 0
+2026-11-15 10:14:14.449 +08 [14228] LOG:  redo done at 0/1F13A40 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 10:14:14.465 +08 [9940] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 10:14:14.489 +08 [9940] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.007 s, sync=0.005 s, total=0.026 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/1F13A78, redo lsn=0/1F13A78
+2026-11-15 10:14:14.505 +08 [8880] LOG:  database system is ready to accept connections
+2026-11-15 10:19:14.496 +08 [9940] LOG:  checkpoint starting: time
+2026-11-15 10:19:18.565 +08 [9940] LOG:  checkpoint complete: wrote 36 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.990 s, sync=0.048 s, total=4.070 s; sync files=36, longest=0.007 s, average=0.002 s; distance=226 kB, estimate=226 kB; lsn=0/1F4C670, redo lsn=0/1F4C5E0
+2026-11-15 10:24:14.574 +08 [9940] LOG:  checkpoint starting: time
+2026-11-15 10:24:23.462 +08 [9940] LOG:  checkpoint complete: wrote 80 buffers (0.5%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=8.828 s, sync=0.019 s, total=8.888 s; sync files=17, longest=0.003 s, average=0.002 s; distance=914 kB, estimate=914 kB; lsn=0/20311C0, redo lsn=0/2031130
+2026-11-15 10:59:14.529 +08 [9940] LOG:  checkpoint starting: time
+2026-11-15 10:59:26.670 +08 [9940] LOG:  checkpoint complete: wrote 109 buffers (0.7%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=12.047 s, sync=0.056 s, total=12.146 s; sync files=41, longest=0.021 s, average=0.002 s; distance=1131 kB, estimate=1131 kB; lsn=0/214BFE0, redo lsn=0/214BF50
+2026-11-15 11:54:14.743 +08 [9940] LOG:  checkpoint starting: time
+2026-11-15 11:54:28.500 +08 [9940] LOG:  checkpoint complete: wrote 125 buffers (0.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=13.675 s, sync=0.045 s, total=13.763 s; sync files=43, longest=0.003 s, average=0.002 s; distance=1246 kB, estimate=1246 kB; lsn=0/2283980, redo lsn=0/22838F0
+2026-11-15 11:59:14.527 +08 [9940] LOG:  checkpoint starting: time
+2026-11-15 11:59:14.664 +08 [9940] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.109 s, sync=0.002 s, total=0.138 s; sync files=1, longest=0.002 s, average=0.002 s; distance=7 kB, estimate=1122 kB; lsn=0/2285720, redo lsn=0/22856C8
+2026-11-15 12:04:58.118 +08 [7204] ERROR:  column "singup_date" does not exist at character 166
+2026-11-15 12:04:58.118 +08 [7204] HINT:  Perhaps you meant to reference the column "customers.signup_date".
+2026-11-15 12:04:58.118 +08 [7204] STATEMENT:  SELECT customer_id, name, city, signup_date
+	FROM customers
+	WHERE city IN ('Lahore', 'Berlin')
+	    AND signup_date BETWEEN '2025-03-01' AND '2025-03-31'
+	ORDER BY singup_date DESC
+2026-11-15 12:09:14.691 +08 [9940] LOG:  checkpoint starting: time
+2026-11-15 12:09:14.853 +08 [9940] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.119 s, sync=0.003 s, total=0.169 s; sync files=1, longest=0.003 s, average=0.003 s; distance=7 kB, estimate=1011 kB; lsn=0/22874C0, redo lsn=0/2287468
+2026-11-15 15:44:46.232 +08 [8880] LOG:  client backend (PID 15040) was terminated by exception 0xC000013A
+2026-11-15 15:44:46.232 +08 [8880] DETAIL:  Failed process was running: SELECT DISTINCT status FROM orders ORDER BY status
+2026-11-15 15:44:46.232 +08 [8880] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 15:44:46.236 +08 [8880] LOG:  terminating any other active server processes
+^C2026-11-15 15:45:44.635 +08 [13900] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 15:45:44.650 +08 [13900] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 15:45:44.650 +08 [13900] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 15:45:44.909 +08 [1292] LOG:  database system was interrupted; last known up at 2026-11-15 12:09:14 +08
+2026-11-15 15:45:49.834 +08 [1292] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 15:45:49.847 +08 [1292] LOG:  redo starts at 0/2287468
+2026-11-15 15:45:49.847 +08 [1292] LOG:  invalid record length at 0/2287570: expected at least 24, got 0
+2026-11-15 15:45:49.848 +08 [1292] LOG:  redo done at 0/2287538 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 15:45:49.862 +08 [7880] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 15:45:49.892 +08 [7880] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.006 s, total=0.032 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/2287570, redo lsn=0/2287570
+2026-11-15 15:45:49.915 +08 [13900] LOG:  database system is ready to accept connections
+2026-11-15 15:55:49.912 +08 [7880] LOG:  checkpoint starting: time
+2026-11-15 15:55:50.052 +08 [7880] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.115 s, sync=0.002 s, total=0.146 s; sync files=1, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/2287818, redo lsn=0/22877C0
+2026-11-15 16:02:37.649 +08 [13900] LOG:  client backend (PID 4872) was terminated by exception 0xC000013A
+2026-11-15 16:02:37.649 +08 [13900] DETAIL:  Failed process was running: SELECT order_id, customer_id, ordered_at FROM orders WHERE status = 'cancelled' AND product_id = 'P03'
+2026-11-15 16:02:37.649 +08 [13900] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 16:02:37.650 +08 [13900] LOG:  terminating any other active server processes
+2026-11-15 16:03:17.625 +08 [6816] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 16:03:17.634 +08 [6816] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 16:03:17.634 +08 [6816] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 16:03:17.832 +08 [14476] LOG:  database system was interrupted; last known up at 2026-11-15 15:55:50 +08
+2026-11-15 16:03:22.856 +08 [14476] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 16:03:22.867 +08 [14476] LOG:  redo starts at 0/22877C0
+2026-11-15 16:03:22.869 +08 [14476] LOG:  invalid record length at 0/228B558: expected at least 24, got 0
+2026-11-15 16:03:22.870 +08 [14476] LOG:  redo done at 0/2289560 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 16:03:22.884 +08 [1556] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 16:03:22.911 +08 [1556] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.005 s, total=0.030 s; sync files=3, longest=0.003 s, average=0.002 s; distance=15 kB, estimate=15 kB; lsn=0/228B558, redo lsn=0/228B558
+2026-11-15 16:03:22.928 +08 [6816] LOG:  database system is ready to accept connections
+2026-11-15 16:14:30.266 +08 [6816] LOG:  client backend (PID 12076) was terminated by exception 0xC000013A
+2026-11-15 16:14:30.266 +08 [6816] DETAIL:  Failed process was running: SELECT COUNT(*) AS orders,
+	    COUNT(customer_id) AS with_customer,
+	    COUNT(DISTINCT customer_id) AS customers,
+	    SUM(quantity) AS units,
+	    ROUND(AVG(quantity), 2) AS avg_qty,
+	    MIN(ordered_at)::date AS first_day,
+	    MAX(ordered_at)::date AS last_day
+	FROM orders;
+2026-11-15 16:14:30.266 +08 [6816] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 16:14:30.268 +08 [6816] LOG:  terminating any other active server processes
+^C2026-11-15 16:15:31.735 +08 [3128] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 16:15:31.755 +08 [3128] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 16:15:31.756 +08 [3128] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 16:15:32.288 +08 [10952] LOG:  database system was interrupted; last known up at 2026-11-15 16:03:22 +08
+2026-11-15 16:15:35.876 +08 [10952] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 16:15:35.889 +08 [10952] LOG:  redo starts at 0/228B5D0
+2026-11-15 16:15:35.892 +08 [10952] LOG:  invalid record length at 0/228D2A0: expected at least 24, got 0
+2026-11-15 16:15:35.892 +08 [10952] LOG:  redo done at 0/228D268 system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.00 s
+2026-11-15 16:15:35.906 +08 [11004] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 16:15:35.937 +08 [11004] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.012 s, sync=0.007 s, total=0.034 s; sync files=3, longest=0.004 s, average=0.003 s; distance=7 kB, estimate=7 kB; lsn=0/228D2A0, redo lsn=0/228D2A0
+2026-11-15 16:15:35.962 +08 [3128] LOG:  database system is ready to accept connections
+2026-11-15 16:22:17.683 +08 [3128] LOG:  client backend (PID 14276) was terminated by exception 0xC000013A
+2026-11-15 16:22:17.683 +08 [3128] DETAIL:  Failed process was running: SELECT COUNT(*) AS orders,
+	    COUNT(customer_id) AS with_customer,
+	    COUNT(DISTINCT customer_id) AS customers,
+	    SUM(quantity) AS units,
+	    ROUND(AVG(quantity), 2) AS avg_qty,
+	    MIN(ordered_at)::date AS first_day,
+	    MAX(ordered_at)::date AS last_day
+	FROM orders;
+2026-11-15 16:22:17.683 +08 [3128] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 16:22:17.685 +08 [3128] LOG:  terminating any other active server processes
+2026-11-15 16:23:52.962 +08 [14808] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 16:23:52.974 +08 [14808] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 16:23:52.975 +08 [14808] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 16:23:53.256 +08 [3528] LOG:  database system was interrupted; last known up at 2026-11-15 16:15:35 +08
+2026-11-15 16:23:54.448 +08 [3528] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 16:23:54.460 +08 [3528] LOG:  redo starts at 0/228D318
+2026-11-15 16:23:54.461 +08 [3528] LOG:  invalid record length at 0/228D350: expected at least 24, got 0
+2026-11-15 16:23:54.461 +08 [3528] LOG:  redo done at 0/228D318 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 16:23:54.476 +08 [15248] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 16:23:54.514 +08 [15248] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.011 s, sync=0.005 s, total=0.041 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/228D350, redo lsn=0/228D350
+2026-11-15 16:23:54.540 +08 [14808] LOG:  database system is ready to accept connections
+2026-11-15 16:28:54.520 +08 [15248] LOG:  checkpoint starting: time
+2026-11-15 16:29:06.715 +08 [15248] LOG:  checkpoint complete: wrote 109 buffers (0.7%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=12.132 s, sync=0.033 s, total=12.197 s; sync files=41, longest=0.002 s, average=0.001 s; distance=1111 kB, estimate=1111 kB; lsn=0/23A3278, redo lsn=0/23A31E8
+2026-11-15 19:49:46.848 +08 [17504] ERROR:  column "orders.status" must appear in the GROUP BY clause or be used in an aggregate function at character 20
+2026-11-15 19:49:46.848 +08 [17504] STATEMENT:  SELECT product_id, status, COUNT(*) FROM orders GROUP BY product_id
+2026-11-15 19:50:06.504 +08 [15248] LOG:  checkpoint starting: time
+2026-11-15 19:50:06.677 +08 [15248] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.126 s, sync=0.007 s, total=0.187 s; sync files=1, longest=0.007 s, average=0.007 s; distance=3 kB, estimate=1000 kB; lsn=0/23A4018, redo lsn=0/23A3FA8
+2026-11-15 19:59:47.956 +08 [14808] LOG:  client backend (PID 8284) was terminated by exception 0xC000013A
+2026-11-15 19:59:47.956 +08 [14808] DETAIL:  Failed process was running: SELECT date_trunc('month', ordered_at)::date AS month,
+	    COUNT(*) AS orders,
+	    SUM(quantity) AS units
+	FROM orders
+	WHERE status <> 'cancelled'
+	GROUP BY month
+	HAVING COUNT(*) > 400
+	ORDER BY month;
+2026-11-15 19:59:47.956 +08 [14808] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-15 19:59:47.958 +08 [14808] LOG:  terminating any other active server processes
+2026-11-15 19:59:48.033 +08 [14808] LOG:  all server processes terminated; reinitializing
+^C2026-11-15 20:00:29.208 +08 [16356] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 20:00:29.219 +08 [16356] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 20:00:29.219 +08 [16356] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 20:00:29.432 +08 [14860] LOG:  database system was interrupted; last known up at 2026-11-15 19:50:06 +08
+2026-11-15 20:00:31.201 +08 [14860] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 20:00:31.214 +08 [14860] LOG:  redo starts at 0/23A3FA8
+2026-11-15 20:00:31.215 +08 [14860] LOG:  invalid record length at 0/23A40C8: expected at least 24, got 0
+2026-11-15 20:00:31.215 +08 [14860] LOG:  redo done at 0/23A4090 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 20:00:31.228 +08 [16072] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 20:00:31.254 +08 [16072] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.004 s, total=0.029 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/23A40C8, redo lsn=0/23A40C8
+2026-11-15 20:00:31.275 +08 [16356] LOG:  database system is ready to accept connections
+2026-11-15 20:05:31.261 +08 [16072] LOG:  checkpoint starting: time
+2026-11-15 20:05:42.695 +08 [16072] LOG:  checkpoint complete: wrote 103 buffers (0.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=11.353 s, sync=0.038 s, total=11.434 s; sync files=41, longest=0.003 s, average=0.001 s; distance=1091 kB, estimate=1091 kB; lsn=0/24B4F78, redo lsn=0/24B4EE8
+2026-11-15 20:40:31.779 +08 [16072] LOG:  checkpoint starting: time
+2026-11-15 20:40:31.980 +08 [16072] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.131 s, sync=0.003 s, total=0.214 s; sync files=1, longest=0.003 s, average=0.003 s; distance=3 kB, estimate=982 kB; lsn=0/24B5D00, redo lsn=0/24B5CA8
+2026-11-15 20:50:32.004 +08 [16072] LOG:  checkpoint starting: time
+2026-11-15 20:50:32.166 +08 [16072] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.122 s, sync=0.003 s, total=0.164 s; sync files=1, longest=0.003 s, average=0.003 s; distance=7 kB, estimate=885 kB; lsn=0/24B7AA0, redo lsn=0/24B7A48
+2026-11-15 21:00:32.180 +08 [16072] LOG:  checkpoint starting: time
+2026-11-15 21:00:32.680 +08 [16072] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.226 s, sync=0.038 s, total=0.505 s; sync files=1, longest=0.038 s, average=0.038 s; distance=10 kB, estimate=797 kB; lsn=0/24BA4A0, redo lsn=0/24BA448
+2026-11-15 22:24:22.904 +08 [9676] ERROR:  syntax error at or near "WHERE" at character 89
+2026-11-15 22:24:22.904 +08 [9676] STATEMENT:  SELECT c.city, SUM(o.quantity * p.price) FROM orders o JOIN customers c JOIN products p WHERE status <> 'cancelled' GROUP BY c.city ORDER BY 2 DESC;
+2026-11-15 22:25:37.770 +08 [17996] ERROR:  syntax error at or near "WHERE" at character 89
+2026-11-15 22:25:37.770 +08 [17996] STATEMENT:  SELECT c.city, SUM(o.quantity * p.price) FROM orders o JOIN customers c JOIN products p WHERE status <> 'cancelled' GROUP BY c.city ORDER BY 2 DESC;
+2026-11-15 22:26:04.559 +08 [8320] ERROR:  syntax error at or near "WHERE" at character 89
+2026-11-15 22:26:04.559 +08 [8320] STATEMENT:  SELECT c.city, SUM(o.quantity * p.price) FROM orders o JOIN customers c JOIN products p WHERE status ISNOT 'cancelled' GROUP BY c.city ORDER BY 2 DESC;
+2026-11-15 23:40:07.692 +08 [1840] FATAL:  role "c" does not exist
+2026-11-16 09:22:41.458 +08 [16072] LOG:  checkpoint starting: time
+2026-11-16 09:22:41.717 +08 [16072] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.142 s, sync=0.003 s, total=0.277 s; sync files=1, longest=0.003 s, average=0.003 s; distance=7 kB, estimate=718 kB; lsn=0/24BC240, redo lsn=0/24BC1E8
+2026-11-18 15:05:25.940 +08 [16356] LOG:  received fast shutdown request
+2026-11-18 15:05:25.951 +08 [16072] LOG:  shutting down
+2026-11-18 15:05:25.957 +08 [16356] LOG:  aborting any active transactions
+2026-11-18 15:05:25.990 +08 [16072] LOG:  checkpoint starting: shutdown immediate
+2026-11-18 15:05:26.013 +08 [18408] ERROR:  canceling statement due to user request
+2026-11-18 15:05:26.111 +08 [16356] LOG:  background worker "logical replication launcher" (PID 18408) exited with exit code 1
+2026-11-18 15:05:26.145 +08 [16072] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.022 s, sync=0.001 s, total=0.187 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=646 kB; lsn=0/24BC2F0, redo lsn=0/24BC2F0
+2026-11-18 15:05:26.380 +08 [16356] LOG:  database system is shut down
+2026-11-18 15:19:26.109 +08 [20460] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-18 15:19:26.122 +08 [20460] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-18 15:19:26.123 +08 [20460] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-18 15:19:26.357 +08 [12772] LOG:  database system was shut down at 2026-11-18 15:05:26 +08
+2026-11-18 15:19:26.389 +08 [20460] LOG:  database system is ready to accept connections
+2026-11-18 15:24:26.408 +08 [6312] LOG:  checkpoint starting: time
+2026-11-18 15:24:26.621 +08 [6312] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.147 s, sync=0.012 s, total=0.226 s; sync files=3, longest=0.005 s, average=0.004 s; distance=7 kB, estimate=7 kB; lsn=0/24BDF78, redo lsn=0/24BDF20
+2026-11-22 21:54:42.791 +08 [19396] ERROR:  column "orders.product_id" must appear in the GROUP BY clause or be used in an aggregate function at character 8
+2026-11-22 21:54:42.791 +08 [19396] STATEMENT:  SELECT product_id,
+	    COUNT(*) AS orders,
+	    SUM(quantity) AS units,
+	    COUNT(*) FILTER (WHERE status = 'cancelled') AS cancelled
+	FROM orders
+	ORDER BY units DESC;
+2026-11-22 21:55:28.148 +08 [13540] ERROR:  column "orders.product_id" must appear in the GROUP BY clause or be used in an aggregate function at character 8
+2026-11-22 21:55:28.148 +08 [13540] STATEMENT:  SELECT product_id,
+	    COUNT(*) AS orders,
+	    SUM(quantity) AS units,
+	    COUNT(*) FILTER (WHERE status = 'cancelled') AS cancelled
+	FROM orders
+	ORDER BY units DESC;
+2026-11-22 22:35:07.357 +08 [6312] LOG:  checkpoint starting: time
+2026-11-22 22:35:09.855 +08 [6312] LOG:  checkpoint complete: wrote 21 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.351 s, sync=0.037 s, total=2.516 s; sync files=20, longest=0.006 s, average=0.002 s; distance=123 kB, estimate=123 kB; lsn=0/24DCD20, redo lsn=0/24DCCC8
+2026-11-22 23:35:10.554 +08 [16396] ERROR:  invalid input syntax for type integer: "abc" at character 8
+2026-11-22 23:35:10.554 +08 [16396] STATEMENT:  SELECT 'abc'::int
+2026-11-22 23:36:26.530 +08 [10004] ERROR:  syntax error at or near "," at character 67
+2026-11-22 23:36:26.530 +08 [10004] STATEMENT:  SELECT v, pg_input_is_valid(v, 'integer') AS ok FROM (VALUE ('42'), ('abc'), ('')) AS t(v)
+2026-11-22 23:48:07.595 +08 [20460] LOG:  client backend (PID 6708) was terminated by exception 0xC000013A
+2026-11-22 23:48:07.595 +08 [20460] DETAIL:  Failed process was running: SELECT now() AS utc_now,
+	    now() AT TIME ZONE 'Asia/Karachi' AS karachi_time,
+	    date_trunc('week', DATE '2026-03-18') AS week_start,
+	    DATE '2026-03-31' - DATE '2026-01-01' AS days;
+2026-11-22 23:48:07.595 +08 [20460] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-22 23:48:07.597 +08 [20460] LOG:  terminating any other active server processes
+2026-11-22 23:48:07.842 +08 [20460] LOG:  received fast shutdown request
+2026-11-23 10:30:27.419 +08 [16944] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-23 10:30:27.434 +08 [16944] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-23 10:30:27.434 +08 [16944] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-23 10:30:27.659 +08 [11532] LOG:  database system was interrupted; last known up at 2026-11-22 22:35:09 +08
+2026-11-23 10:30:33.762 +08 [11532] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-23 10:30:33.773 +08 [11532] LOG:  redo starts at 0/24DCCC8
+2026-11-23 10:30:33.773 +08 [11532] LOG:  invalid record length at 0/24DCDD0: expected at least 24, got 0
+2026-11-23 10:30:33.773 +08 [11532] LOG:  redo done at 0/24DCD98 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-23 10:30:33.786 +08 [12840] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-23 10:30:33.813 +08 [12840] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.005 s, total=0.029 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/24DCDD0, redo lsn=0/24DCDD0
+2026-11-23 10:30:33.839 +08 [16944] LOG:  database system is ready to accept connections
+2026-11-23 10:35:44.509 +08 [16944] LOG:  background worker "logical replication launcher" (PID 20872) was terminated by exception 0xC000013A
+2026-11-23 10:35:44.509 +08 [16944] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-23 10:35:44.518 +08 [16944] LOG:  terminating any other active server processes
+2026-11-23 10:37:46.092 +08 [19332] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-23 10:37:46.106 +08 [19332] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-23 10:37:46.107 +08 [19332] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-23 10:37:46.294 +08 [20596] LOG:  database system was interrupted; last known up at 2026-11-23 10:30:33 +08
+2026-11-23 10:37:47.802 +08 [20596] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-23 10:37:47.817 +08 [20596] LOG:  redo starts at 0/24DCE48
+2026-11-23 10:37:47.817 +08 [20596] LOG:  invalid record length at 0/24DCE80: expected at least 24, got 0
+2026-11-23 10:37:47.817 +08 [20596] LOG:  redo done at 0/24DCE48 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-23 10:37:47.836 +08 [11300] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-23 10:37:47.864 +08 [11300] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.010 s, sync=0.005 s, total=0.036 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/24DCE80, redo lsn=0/24DCE80
+2026-11-23 10:37:47.895 +08 [19332] LOG:  database system is ready to accept connections
+2026-11-23 10:40:12.556 +08 [19332] LOG:  background worker "logical replication launcher" (PID 20380) was terminated by exception 0xC000013A
+2026-11-23 10:40:12.556 +08 [19332] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-23 10:40:12.562 +08 [19332] LOG:  terminating any other active server processes
+2026-11-23 10:40:12.621 +08 [19332] LOG:  all server processes terminated; reinitializing
+^C2026-11-23 10:46:10.632 +08 [19708] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-23 10:46:10.645 +08 [19708] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-23 10:46:10.645 +08 [19708] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-23 10:46:10.816 +08 [10348] LOG:  database system was interrupted; last known up at 2026-11-23 10:44:43 +08
+2026-11-23 10:46:11.869 +08 [10348] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-23 10:46:11.877 +08 [10348] LOG:  redo starts at 0/24DCFA8
+2026-11-23 10:46:11.877 +08 [10348] LOG:  invalid record length at 0/24DCFE0: expected at least 24, got 0
+2026-11-23 10:46:11.878 +08 [10348] LOG:  redo done at 0/24DCFA8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-23 10:46:11.892 +08 [14716] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-23 10:46:11.916 +08 [14716] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.004 s, total=0.027 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/24DCFE0, redo lsn=0/24DCFE0
+2026-11-23 10:46:11.936 +08 [19708] LOG:  database system is ready to accept connections
+2026-11-23 10:48:39.430 +08 [19708] LOG:  background worker "logical replication launcher" (PID 20532) was terminated by exception 0xC000013A
+2026-11-23 10:48:39.430 +08 [19708] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-23 10:48:39.431 +08 [19708] LOG:  terminating any other active server processes
+2026-11-23 10:49:24.407 +08 [4308] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-23 10:49:24.416 +08 [4308] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-23 10:49:24.416 +08 [4308] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-23 10:49:24.605 +08 [6516] LOG:  database system was interrupted; last known up at 2026-11-23 10:46:11 +08
+2026-11-23 10:49:25.755 +08 [6516] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-23 10:49:25.771 +08 [6516] LOG:  redo starts at 0/24DD058
+2026-11-23 10:49:25.771 +08 [6516] LOG:  invalid record length at 0/24DD090: expected at least 24, got 0
+2026-11-23 10:49:25.771 +08 [6516] LOG:  redo done at 0/24DD058 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-23 10:49:25.784 +08 [19180] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-23 10:49:25.807 +08 [19180] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.005 s, total=0.026 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/24DD090, redo lsn=0/24DD090
+2026-11-23 10:49:25.828 +08 [4308] LOG:  database system is ready to accept connections
+2026-11-23 10:54:25.822 +08 [19180] LOG:  checkpoint starting: time
+2026-11-23 10:54:26.016 +08 [19180] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.130 s, sync=0.003 s, total=0.198 s; sync files=1, longest=0.003 s, average=0.003 s; distance=7 kB, estimate=7 kB; lsn=0/24DEDE8, redo lsn=0/24DED90
+2026-11-23 13:55:27.498 +08 [12000] ERROR:  syntax error at or near "IDENTIFY" at character 68
+2026-11-23 13:55:27.498 +08 [12000] STATEMENT:  CREATE TABLE payments (
+	    payment_id BIGINT GENERATED ALWAYS AS IDENTIFY PRIMARY KEY,
+	    order_id INT NOT NULL REFERENCES orders (order_id),
+	    amount NUMERIC(10, 2) NOT NULL CHECK (amount > 0),
+	    method TEXT NOT NULL CHECK (method IN ('card', 'cash', 'wallet')),
+	    paid_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+	    UNIQUE (order_id)
+	);
+2026-11-23 13:55:27.588 +08 [12000] ERROR:  syntax error at or near "(" at character 76
+2026-11-23 13:55:27.588 +08 [12000] STATEMENT:  INSERT INTO payments (order_id, amount, method)
+	VALUES (1, 59.90, 'card') (2, 239.60, 'wallet');
+2026-11-23 13:55:27.647 +08 [12000] ERROR:  relation "payments" does not exist at character 50
+2026-11-23 13:55:27.647 +08 [12000] STATEMENT:  SELECT payment_id, order_id, amount, method FROM payments;
+2026-11-23 13:59:25.390 +08 [19180] LOG:  checkpoint starting: time
+2026-11-23 13:59:31.662 +08 [19180] LOG:  checkpoint complete: wrote 53 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=6.010 s, sync=0.110 s, total=6.282 s; sync files=40, longest=0.012 s, average=0.003 s; distance=216 kB, estimate=216 kB; lsn=0/2514F50, redo lsn=0/2514EC0
+2026-11-23 14:03:23.609 +08 [6036] ERROR:  syntax error at or near "(" at character 22
+2026-11-23 14:03:23.609 +08 [6036] STATEMENT:  SELECT INTO payments (order_id, amount, method) VALUES (999999, 10, 'card')
+2026-11-23 14:04:04.544 +08 [16264] ERROR:  insert or update on table "payments" violates foreign key constraint "payments_order_id_fkey"
+2026-11-23 14:04:04.544 +08 [16264] DETAIL:  Key (order_id)=(999999) is not present in table "orders".
+2026-11-23 14:04:04.544 +08 [16264] STATEMENT:  INSERT INTO payments (order_id, amount, method) VALUES (999999, 10, 'card')
+2026-11-23 14:04:25.691 +08 [19180] LOG:  checkpoint starting: time
+2026-11-23 14:04:26.153 +08 [19180] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.438 s, sync=0.009 s, total=0.463 s; sync files=5, longest=0.004 s, average=0.002 s; distance=1 kB, estimate=194 kB; lsn=0/25153A8, redo lsn=0/2515350
+2026-11-23 14:05:04.750 +08 [18236] ERROR:  new row for relation "payments" violates check constraint "payments_amount_check"
+2026-11-23 14:05:04.750 +08 [18236] DETAIL:  Failing row contains (4, 4, -5.00, card, 2026-11-23 14:05:04.708634+08).
+2026-11-23 14:05:04.750 +08 [18236] STATEMENT:  INSERT INTO payments (order_id, amount, method) VALUES (4, -5, 'card')
+2026-11-23 14:05:46.982 +08 [8108] ERROR:  duplicate key value violates unique constraint "payments_order_id_key"
+2026-11-23 14:05:46.982 +08 [8108] DETAIL:  Key (order_id)=(1) already exists.
+2026-11-23 14:05:46.982 +08 [8108] STATEMENT:  INSERT INTO payments (order_id, amount, method) VALUES (1, 10, 'cash')
+2026-11-23 14:07:10.760 +08 [5288] ERROR:  syntax error at or near "ADDD" at character 20
+2026-11-23 14:07:10.760 +08 [5288] STATEMENT:  ALTER TABLE orders ADDD FOREIGN KEY (customer_id) REFERENCES customers (cusomter_id)
+2026-11-23 14:07:25.506 +08 [19988] ERROR:  column "cusomter_id" referenced in foreign key constraint does not exist
+2026-11-23 14:07:25.506 +08 [19988] STATEMENT:  ALTER TABLE orders ADD FOREIGN KEY (customer_id) REFERENCES customers (cusomter_id)
+2026-11-23 14:09:25.166 +08 [19180] LOG:  checkpoint starting: time
+2026-11-23 14:09:27.546 +08 [19180] LOG:  checkpoint complete: wrote 21 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.319 s, sync=0.033 s, total=2.381 s; sync files=19, longest=0.004 s, average=0.002 s; distance=89 kB, estimate=184 kB; lsn=0/252BAE8, redo lsn=0/252BA90
+2026-11-23 14:14:25.523 +08 [19180] LOG:  checkpoint starting: time
+2026-11-23 14:18:55.232 +08 [19180] LOG:  checkpoint complete: wrote 2552 buffers (15.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 5 recycled; write=269.548 s, sync=0.030 s, total=269.710 s; sync files=19, longest=0.004 s, average=0.002 s; distance=78888 kB, estimate=78888 kB; lsn=0/7237220, redo lsn=0/7235B30
+2026-11-26 21:49:44.929 +08 [4308] LOG:  client backend (PID 3604) was terminated by exception 0xC000013A
+2026-11-26 21:49:44.929 +08 [4308] DETAIL:  Failed process was running: EXPLAIN ANALYZE SELECT * FROM big_orders WHERE customer_id = 42
+2026-11-26 21:49:44.929 +08 [4308] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-26 21:49:45.012 +08 [4308] LOG:  terminating any other active server processes
+2026-11-26 21:49:47.517 +08 [4308] LOG:  all server processes terminated; reinitializing
+2026-11-28 22:30:02.552 +08 [1200] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-28 22:30:02.564 +08 [1200] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-28 22:30:02.564 +08 [1200] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-28 22:30:02.803 +08 [8152] LOG:  database system was interrupted; last known up at 2026-11-23 14:18:55 +08
+2026-11-28 22:30:08.844 +08 [8152] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-28 22:30:08.854 +08 [8152] LOG:  redo starts at 0/7235B30
+2026-11-28 22:30:08.856 +08 [8152] LOG:  invalid record length at 0/72372D0: expected at least 24, got 0
+2026-11-28 22:30:08.857 +08 [8152] LOG:  redo done at 0/7237298 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-28 22:30:08.870 +08 [17360] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-28 22:30:08.898 +08 [17360] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.011 s, sync=0.005 s, total=0.031 s; sync files=3, longest=0.002 s, average=0.002 s; distance=5 kB, estimate=5 kB; lsn=0/72372D0, redo lsn=0/72372D0
+2026-11-28 22:30:08.919 +08 [1200] LOG:  database system is ready to accept connections
+2026-11-28 22:35:08.919 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 22:35:14.702 +08 [17360] LOG:  checkpoint complete: wrote 50 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.633 s, sync=0.088 s, total=5.791 s; sync files=39, longest=0.014 s, average=0.003 s; distance=236 kB, estimate=236 kB; lsn=0/72724C0, redo lsn=0/7272468
+2026-11-28 22:40:08.962 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 22:44:10.925 +08 [17360] LOG:  checkpoint complete: wrote 2294 buffers (14.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 4 recycled; write=241.839 s, sync=0.038 s, total=241.963 s; sync files=21, longest=0.006 s, average=0.002 s; distance=78474 kB, estimate=78474 kB; lsn=0/F8462C8, redo lsn=0/BF14F60
+2026-11-28 22:50:08.951 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 22:50:10.953 +08 [17360] LOG:  checkpoint complete: wrote 17 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 4 recycled; write=1.900 s, sync=0.026 s, total=2.010 s; sync files=16, longest=0.005 s, average=0.002 s; distance=58579 kB, estimate=76485 kB; lsn=0/F849ED0, redo lsn=0/F849E40
+2026-11-28 22:55:08.966 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 22:55:12.065 +08 [17360] LOG:  checkpoint complete: wrote 26 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.039 s, sync=0.034 s, total=3.100 s; sync files=25, longest=0.004 s, average=0.002 s; distance=157 kB, estimate=68852 kB; lsn=0/F871E98, redo lsn=0/F8712E8
+2026-11-28 22:59:36.514 +08 [2740] ERROR:  column "qty" does not exist at character 65
+2026-11-28 22:59:36.514 +08 [2740] STATEMENT:  INSERT INTO daily_sales
+	SELECT ordered_at::date, COUNT(*), SUM(qty)
+	FROM orders
+	GROUP BY 1;
+2026-11-28 23:00:08.075 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 23:00:09.237 +08 [17360] LOG:  checkpoint complete: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.109 s, sync=0.011 s, total=1.166 s; sync files=10, longest=0.003 s, average=0.002 s; distance=78 kB, estimate=61975 kB; lsn=0/F884E98, redo lsn=0/F884E40
+2026-11-28 23:05:08.255 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 23:05:08.740 +08 [17360] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.436 s, sync=0.008 s, total=0.490 s; sync files=6, longest=0.003 s, average=0.002 s; distance=49 kB, estimate=55782 kB; lsn=0/F891398, redo lsn=0/F891340
+2026-11-28 23:06:48.001 +08 [8320] ERROR:  syntax error at or near ";" at character 24
+2026-11-28 23:06:48.001 +08 [8320] STATEMENT:  INSERT INTO daily_sales;
+2026-11-28 23:10:08.751 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 23:10:09.367 +08 [17360] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.563 s, sync=0.013 s, total=0.614 s; sync files=6, longest=0.006 s, average=0.003 s; distance=47 kB, estimate=50208 kB; lsn=0/F89D060, redo lsn=0/F89D008
+2026-11-28 23:11:57.701 +08 [21416] ERROR:  column "qty" does not exist at character 65
+2026-11-28 23:11:57.701 +08 [21416] STATEMENT:  INSERT INTO daily_sales
+	SELECT ordered_at::date, COUNT(*), SUM(qty)
+	FROM orders
+	GROUP BY 1;
+2026-11-28 23:14:16.734 +08 [5524] ERROR:  column "qty" does not exist at character 65
+2026-11-28 23:14:16.734 +08 [5524] STATEMENT:  INSERT INTO daily_sales
+	SELECT ordered_at::date, COUNT(*), SUM(qty)
+	FROM orders
+	GROUP BY 1;
+2026-11-28 23:15:08.390 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 23:15:09.007 +08 [17360] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.557 s, sync=0.028 s, total=0.621 s; sync files=7, longest=0.012 s, average=0.004 s; distance=70 kB, estimate=45195 kB; lsn=0/F8AEA10, redo lsn=0/F8AE9B8
+2026-11-28 23:16:59.521 +08 [20400] ERROR:  column "qty" does not exist at character 65
+2026-11-28 23:16:59.521 +08 [20400] STATEMENT:  INSERT INTO daily_sales
+	SELECT ordered_at::date, COUNT(*), SUM(qty)
+	FROM orders
+	GROUP BY 1;
+2026-11-28 23:20:08.025 +08 [17360] LOG:  checkpoint starting: time
+2026-11-28 23:20:08.673 +08 [17360] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.568 s, sync=0.041 s, total=0.650 s; sync files=6, longest=0.012 s, average=0.007 s; distance=61 kB, estimate=40681 kB; lsn=0/F8BDF70, redo lsn=0/F8BDF18
+2026-11-29 00:58:22.647 +08 [1200] LOG:  background worker "logical replication launcher" (PID 4756) was terminated by exception 0xC000013A
+2026-11-29 00:58:22.647 +08 [1200] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-11-29 00:58:22.657 +08 [1200] LOG:  terminating any other active server processes
+2026-11-29 00:58:22.854 +08 [1200] LOG:  received fast shutdown request
+^C2026-11-30 22:57:31.139 +08 [17964] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-30 22:57:31.157 +08 [17964] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-30 22:57:31.157 +08 [17964] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-30 22:57:31.442 +08 [2472] LOG:  database system was interrupted; last known up at 2026-11-28 23:20:08 +08
+2026-11-30 22:57:39.456 +08 [2472] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-30 22:57:39.488 +08 [2472] LOG:  redo starts at 0/F8BDF18
+2026-11-30 22:57:39.490 +08 [2472] LOG:  invalid record length at 0/F8BE038: expected at least 24, got 0
+2026-11-30 22:57:39.490 +08 [2472] LOG:  redo done at 0/F8BDFE8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-30 22:57:39.531 +08 [21500] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-30 22:57:39.640 +08 [21500] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.039 s, sync=0.010 s, total=0.112 s; sync files=2, longest=0.007 s, average=0.005 s; distance=0 kB, estimate=0 kB; lsn=0/F8BE038, redo lsn=0/F8BE038
+2026-11-30 22:57:39.684 +08 [17964] LOG:  database system is ready to accept connections
+2026-11-30 23:02:39.650 +08 [21500] LOG:  checkpoint starting: time
+2026-11-30 23:02:44.865 +08 [21500] LOG:  checkpoint complete: wrote 46 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.079 s, sync=0.081 s, total=5.216 s; sync files=36, longest=0.015 s, average=0.003 s; distance=292 kB, estimate=292 kB; lsn=0/F907118, redo lsn=0/F907088
+2026-11-30 23:22:40.600 +08 [21500] LOG:  checkpoint starting: time
+2026-11-30 23:22:46.992 +08 [21500] LOG:  checkpoint complete: wrote 18 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.482 s, sync=0.859 s, total=6.863 s; sync files=14, longest=0.132 s, average=0.062 s; distance=94 kB, estimate=272 kB; lsn=0/F927320, redo lsn=0/F91E9C8
+2026-12-04 10:17:23.925 +08 [12244] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-04 10:17:23.938 +08 [12244] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-04 10:17:23.938 +08 [12244] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-04 10:17:24.555 +08 [4696] LOG:  database system was interrupted; last known up at 2026-11-30 23:22:46 +08
+2026-12-04 10:17:34.714 +08 [4696] LOG:  syncing data directory (fsync), elapsed time: 10.15 s, current path: ./base/5/4160
+2026-12-04 10:17:37.892 +08 [4696] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-04 10:17:37.904 +08 [4696] LOG:  redo starts at 0/F91E9C8
+2026-12-04 10:17:37.918 +08 [4696] LOG:  invalid record length at 0/F9273D0: expected at least 24, got 0
+2026-12-04 10:17:37.919 +08 [4696] LOG:  redo done at 0/F927398 system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.01 s
+2026-12-04 10:17:37.932 +08 [2412] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-04 10:17:37.981 +08 [2412] LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.015 s, sync=0.013 s, total=0.051 s; sync files=7, longest=0.003 s, average=0.002 s; distance=34 kB, estimate=34 kB; lsn=0/F9273D0, redo lsn=0/F9273D0
+2026-12-04 10:17:38.012 +08 [12244] LOG:  database system is ready to accept connections
+2026-12-04 10:22:38.004 +08 [2412] LOG:  checkpoint starting: time
+2026-12-04 10:22:41.601 +08 [2412] LOG:  checkpoint complete: wrote 32 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.519 s, sync=0.041 s, total=3.602 s; sync files=29, longest=0.004 s, average=0.002 s; distance=163 kB, estimate=163 kB; lsn=0/F951C30, redo lsn=0/F9501A8
+2026-12-04 10:43:31.521 +08 [12244] LOG:  background worker "logical replication launcher" (PID 3580) was terminated by exception 0xC000013A
+2026-12-04 10:43:31.521 +08 [12244] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-04 10:43:31.523 +08 [12244] LOG:  terminating any other active server processes
+2026-12-04 10:43:31.573 +08 [12244] LOG:  received fast shutdown request
+2026-12-04 10:53:33.703 +08 [15252] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-04 10:53:33.714 +08 [15252] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-04 10:53:33.715 +08 [15252] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-04 10:53:33.893 +08 [9484] LOG:  database system was interrupted; last known up at 2026-12-04 10:22:41 +08
+2026-12-04 10:53:35.456 +08 [9484] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-04 10:53:35.467 +08 [9484] LOG:  redo starts at 0/F9501A8
+2026-12-04 10:53:35.471 +08 [9484] LOG:  invalid record length at 0/F951CE0: expected at least 24, got 0
+2026-12-04 10:53:35.471 +08 [9484] LOG:  redo done at 0/F951CA8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-04 10:53:35.485 +08 [7424] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-04 10:53:35.514 +08 [7424] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.010 s, sync=0.006 s, total=0.033 s; sync files=3, longest=0.003 s, average=0.002 s; distance=6 kB, estimate=6 kB; lsn=0/F951CE0, redo lsn=0/F951CE0
+2026-12-04 10:53:35.539 +08 [15252] LOG:  database system is ready to accept connections
+2026-12-04 10:58:35.522 +08 [7424] LOG:  checkpoint starting: time
+2026-12-04 10:58:39.167 +08 [7424] LOG:  checkpoint complete: wrote 32 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.578 s, sync=0.032 s, total=3.648 s; sync files=31, longest=0.004 s, average=0.002 s; distance=203 kB, estimate=203 kB; lsn=0/F984998, redo lsn=0/F984940
+2026-12-04 22:23:36.443 +08 [7424] LOG:  checkpoint starting: time
+2026-12-04 22:23:40.938 +08 [7424] LOG:  checkpoint complete: wrote 40 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.386 s, sync=0.028 s, total=4.511 s; sync files=32, longest=0.005 s, average=0.001 s; distance=268 kB, estimate=268 kB; lsn=0/F9C7B18, redo lsn=0/F9C7A88
+2026-12-04 22:34:27.709 +08 [15252] LOG:  background worker "logical replication launcher" (PID 7548) was terminated by exception 0xC000013A
+2026-12-04 22:34:27.709 +08 [15252] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-04 22:34:27.711 +08 [15252] LOG:  terminating any other active server processes
+2026-12-04 22:34:27.790 +08 [15252] LOG:  all server processes terminated; reinitializing
+^C2026-12-04 22:51:48.212 +08 [13600] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-04 22:51:48.221 +08 [13600] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-04 22:51:48.222 +08 [13600] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-04 22:51:48.435 +08 [17468] LOG:  database system was interrupted; last known up at 2026-12-04 22:23:40 +08
+2026-12-04 22:51:53.725 +08 [17468] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-04 22:51:53.738 +08 [17468] LOG:  redo starts at 0/F9C7A88
+2026-12-04 22:51:53.738 +08 [17468] LOG:  invalid record length at 0/F9C7BC8: expected at least 24, got 0
+2026-12-04 22:51:53.738 +08 [17468] LOG:  redo done at 0/F9C7B90 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-04 22:51:53.751 +08 [9724] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-04 22:51:53.780 +08 [9724] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.012 s, sync=0.005 s, total=0.031 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/F9C7BC8, redo lsn=0/F9C7BC8
+2026-12-04 22:51:53.799 +08 [13600] LOG:  database system is ready to accept connections
+2026-12-04 22:52:05.037 +08 [16528] ERROR:  syntax error at or near "IDENTIFY" at character 88
+2026-12-04 22:52:05.037 +08 [16528] STATEMENT:  CREATE TABLE IF NOT EXISTS dim_customer (
+	    customer_key BIGINT GENERATED ALWAYS AS IDENTIFY PRIMARY KEY,
+	    customer_id INT NOT NULL,
+	    name TEXT NOT NULL,
+	    city TEXT NOT NULL,
+	    valid_from DATE NOT NULL,
+	    valid_to DATE NOT NULL DEFAULT '9999-12-31',
+	    is_current BOOLEAN NOT NULL DEFAULT true
+	);
+2026-12-04 22:52:05.056 +08 [16528] ERROR:  relation "dim_customer" does not exist
+2026-12-04 22:52:05.056 +08 [16528] STATEMENT:  CREATE UNIQUE INDEX IF NOT EXISTS one_current_row
+	ON dim_customer (customer_id) WHERE is_current;
+2026-12-04 22:56:53.794 +08 [9724] LOG:  checkpoint starting: time
+2026-12-04 22:56:54.840 +08 [17732] ERROR:  syntax error at or near "IDENTIFY" at character 88
+2026-12-04 22:56:54.840 +08 [17732] STATEMENT:  CREATE TABLE IF NOT EXISTS dim_customer (
+	    customer_key BIGINT GENERATED ALWAYS AS IDENTIFY PRIMARY KEY,
+	    customer_id INT NOT NULL,
+	    name TEXT NOT NULL,
+	    city TEXT NOT NULL,
+	    valid_from DATE NOT NULL,
+	    valid_to DATE NOT NULL DEFAULT '9999-12-31',
+	    is_current BOOLEAN NOT NULL DEFAULT true
+	);
+2026-12-04 22:56:54.860 +08 [17732] ERROR:  relation "dim_customer" does not exist
+2026-12-04 22:56:54.860 +08 [17732] STATEMENT:  CREATE UNIQUE INDEX IF NOT EXISTS one_current_row
+	ON dim_customer (customer_id) WHERE is_current;
+2026-12-04 22:56:55.948 +08 [9724] LOG:  checkpoint complete: wrote 19 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.094 s, sync=0.020 s, total=2.156 s; sync files=20, longest=0.003 s, average=0.001 s; distance=113 kB, estimate=113 kB; lsn=0/F9E4400, redo lsn=0/F9E4370
+2026-12-04 22:59:13.377 +08 [13600] LOG:  background worker "logical replication launcher" (PID 17004) was terminated by exception 0xC000013A
+2026-12-04 22:59:13.377 +08 [13600] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-04 22:59:13.379 +08 [13600] LOG:  terminating any other active server processes
+2026-12-04 22:59:13.414 +08 [13600] LOG:  all server processes terminated; reinitializing
+2026-12-04 23:00:03.610 +08 [13324] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-04 23:00:03.626 +08 [13324] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-04 23:00:03.626 +08 [13324] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-04 23:00:03.846 +08 [4140] LOG:  database system was interrupted; last known up at 2026-12-04 22:56:55 +08
+2026-12-04 23:00:05.433 +08 [4140] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-04 23:00:05.446 +08 [4140] LOG:  redo starts at 0/F9E4370
+2026-12-04 23:00:05.501 +08 [4140] LOG:  invalid record length at 0/FA164F8: expected at least 24, got 0
+2026-12-04 23:00:05.502 +08 [4140] LOG:  redo done at 0/FA164C0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.05 s
+2026-12-04 23:00:05.511 +08 [3688] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-04 23:00:05.611 +08 [3688] LOG:  checkpoint complete: wrote 45 buffers (0.3%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.041 s, sync=0.040 s, total=0.102 s; sync files=40, longest=0.003 s, average=0.001 s; distance=200 kB, estimate=200 kB; lsn=0/FA164F8, redo lsn=0/FA164F8
+2026-12-04 23:00:05.716 +08 [13324] LOG:  database system is ready to accept connections
+2026-12-04 23:05:05.617 +08 [3688] LOG:  checkpoint starting: time
+2026-12-04 23:05:06.197 +08 [3688] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.552 s, sync=0.008 s, total=0.581 s; sync files=4, longest=0.003 s, average=0.002 s; distance=22 kB, estimate=182 kB; lsn=0/FA1BF98, redo lsn=0/FA1BF40
+2026-12-04 23:08:39.515 +08 [13324] LOG:  background worker "logical replication launcher" (PID 14896) was terminated by exception 0xC000013A
+2026-12-04 23:08:39.515 +08 [13324] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-04 23:08:39.516 +08 [13324] LOG:  terminating any other active server processes
+^C2026-12-04 23:37:39.662 +08 [11012] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-04 23:37:39.673 +08 [11012] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-04 23:37:39.673 +08 [11012] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-04 23:37:39.864 +08 [5480] LOG:  database system was interrupted; last known up at 2026-12-04 23:05:06 +08
+2026-12-04 23:37:41.691 +08 [5480] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-04 23:37:41.705 +08 [5480] LOG:  redo starts at 0/FA1BF40
+2026-12-04 23:37:41.706 +08 [5480] LOG:  invalid record length at 0/FA1C060: expected at least 24, got 0
+2026-12-04 23:37:41.706 +08 [5480] LOG:  redo done at 0/FA1C028 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-04 23:37:41.727 +08 [16436] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-04 23:37:41.759 +08 [16436] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.007 s, total=0.036 s; sync files=2, longest=0.004 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/FA1C060, redo lsn=0/FA1C060
+2026-12-04 23:37:41.783 +08 [11012] LOG:  database system is ready to accept connections
+2026-12-04 23:47:41.793 +08 [16436] LOG:  checkpoint starting: time
+2026-12-04 23:47:44.222 +08 [16436] LOG:  checkpoint complete: wrote 21 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.351 s, sync=0.035 s, total=2.435 s; sync files=29, longest=0.004 s, average=0.002 s; distance=151 kB, estimate=151 kB; lsn=0/FA42090, redo lsn=0/FA42038
+2026-12-04 23:52:41.230 +08 [16436] LOG:  checkpoint starting: time
+2026-12-04 23:52:41.723 +08 [16436] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.446 s, sync=0.007 s, total=0.495 s; sync files=2, longest=0.006 s, average=0.004 s; distance=29 kB, estimate=139 kB; lsn=0/FA497B0, redo lsn=0/FA49758
+2026-12-05 00:12:41.773 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 00:12:47.366 +08 [16436] LOG:  checkpoint complete: wrote 49 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.438 s, sync=0.095 s, total=5.597 s; sync files=40, longest=0.010 s, average=0.003 s; distance=316 kB, estimate=316 kB; lsn=0/FA987F8, redo lsn=0/FA98768
+2026-12-05 00:15:59.074 +08 [13996] ERROR:  syntax error at or near ";" at character 245
+2026-12-05 00:15:59.074 +08 [13996] STATEMENT:  SELECT c.city, p.category,
+	    COUNT(*) AS orders, SUM(f.amount) AS revenue
+	FROM fact_sales AS f
+	JOIN dim_customer AS c USING (customer_key)
+	JOIN dim_product AS p USING (product_id)
+	GROUP BY c.city, p.category
+	ORDER BY revenue DESC
+	LIMIT;
+2026-12-05 00:17:41.387 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 00:17:41.660 +08 [16436] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.235 s, sync=0.002 s, total=0.275 s; sync files=1, longest=0.002 s, average=0.002 s; distance=15 kB, estimate=285 kB; lsn=0/FA9C640, redo lsn=0/FA9C5B0
+2026-12-05 00:22:41.668 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 00:22:42.599 +08 [16436] LOG:  checkpoint complete: wrote 8 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.884 s, sync=0.012 s, total=0.934 s; sync files=8, longest=0.003 s, average=0.002 s; distance=36 kB, estimate=261 kB; lsn=0/FAA5818, redo lsn=0/FAA57C0
+2026-12-05 15:33:42.506 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 15:33:45.475 +08 [16436] LOG:  checkpoint complete: wrote 26 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.892 s, sync=0.022 s, total=2.981 s; sync files=22, longest=0.002 s, average=0.001 s; distance=153 kB, estimate=250 kB; lsn=0/FACBE00, redo lsn=0/FACBD70
+2026-12-05 15:38:42.492 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 15:38:42.755 +08 [16436] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.228 s, sync=0.004 s, total=0.263 s; sync files=2, longest=0.003 s, average=0.002 s; distance=9 kB, estimate=226 kB; lsn=0/FACE3D8, redo lsn=0/FACE380
+2026-12-05 15:40:08.396 +08 [17736] ERROR:  data quality checks failed
+2026-12-05 15:40:08.396 +08 [17736] CONTEXT:  PL/pgSQL function inline_code_block line 4 at RAISE
+2026-12-05 15:40:08.396 +08 [17736] STATEMENT:  DO $$
+	BEGIN
+	    IF EXISTS (SELECT 1 FROM dq_results WHERE failures > 0) THEN
+	        RAISE EXCEPTION 'data quality checks failed';
+	    END IF;
+	END $$;
+2026-12-05 15:43:42.770 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 15:43:43.031 +08 [16436] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.230 s, sync=0.008 s, total=0.264 s; sync files=3, longest=0.006 s, average=0.003 s; distance=7 kB, estimate=204 kB; lsn=0/FAD0388, redo lsn=0/FAD0330
+2026-12-05 21:32:52.991 +08 [2832] ERROR:  COPY from stdin failed: error from Python: FileNotFoundError - [Errno 2] No such file or directory: 'data\\orders_2026-10-30.csv'
+2026-12-05 21:32:52.991 +08 [2832] CONTEXT:  COPY stg_orders, line 1
+2026-12-05 21:32:52.991 +08 [2832] STATEMENT:  COPY stg_orders FROM STDIN (FORMAT csv, HEADER)
+2026-12-05 21:33:43.676 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 21:33:49.121 +08 [16436] LOG:  checkpoint complete: wrote 43 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.024 s, sync=0.098 s, total=5.494 s; sync files=33, longest=0.017 s, average=0.003 s; distance=287 kB, estimate=287 kB; lsn=0/FB18308, redo lsn=0/FB18278
+2026-12-05 21:35:34.288 +08 [6636] FATAL:  role "basics" does not exist
+2026-12-05 21:38:43.131 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 21:38:44.552 +08 [16436] LOG:  checkpoint complete: wrote 12 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.370 s, sync=0.019 s, total=1.423 s; sync files=7, longest=0.008 s, average=0.003 s; distance=68 kB, estimate=265 kB; lsn=0/FB29678, redo lsn=0/FB29620
+2026-12-05 21:43:43.566 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 21:45:33.045 +08 [16436] LOG:  checkpoint complete: wrote 988 buffers (6.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=109.157 s, sync=0.290 s, total=109.480 s; sync files=302, longest=0.006 s, average=0.001 s; distance=4689 kB, estimate=4689 kB; lsn=0/FFBDD38, redo lsn=0/FFBDCA8
+2026-12-05 22:03:43.251 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 22:03:50.261 +08 [16436] LOG:  checkpoint complete: wrote 61 buffers (0.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 1 removed, 0 recycled; write=6.775 s, sync=0.168 s, total=7.015 s; sync files=62, longest=0.029 s, average=0.003 s; distance=376 kB, estimate=4258 kB; lsn=0/1001BEC8, redo lsn=0/1001BE38
+2026-12-05 23:45:31.487 +08 [2800] ERROR:  column s.order_it does not exist at character 601
+2026-12-05 23:45:31.487 +08 [2800] HINT:  Perhaps you meant to reference the column "s.order_id".
+2026-12-05 23:45:31.487 +08 [2800] STATEMENT:  INSERT INTO core.load_log(load_day, staged, rejected)
+	SELECT current_setting('etl.day')::date, COUNT(*),
+	    COUNT(*) FILTER (WHERE NOT pg_input_is_valid(quantity, 'integer'))
+	FROM staging.orders
+	ON CONFLICT (load_day) DO UPDATE SET
+	    staged = EXCLUDED.staged,
+	    rejected = EXCLUDED.rejected,
+	    loaded_at = now();
+	
+	WITH ranked AS (
+	    SELECT *, ROW_NUMBER() OVER (
+	        PARTITION BY order_id ORDER BY updated_at DESC) AS rn
+	    FROM staging.orders
+	    WHERE pg_input_is_valid(quantity, 'integer')
+	)
+	MERGE INTO core.orders AS t
+	USING (SELECT * FROM ranked WHERE rn = 1) AS s
+	ON t.order_id = s.order_it::int
+	WHEN MATCHED AND t.updated_at < s.updated_at::timestamptz THEN
+	    UPDATE SET status = s.status,
+	        quantity = s.quantity::int,
+	        updated_at = s.updated_at::timestamptz
+	WHEN NOT MATCHED THEN INSERT VALUES (
+	    s.order_id::int, s.customer_id::int, s.product_id, s.quantity::int,
+	    s.unit_price::numeric, s.status,
+	    s.ordered_at::timestamptz, s.updated_at::timestamptz);
+	
+	TRUNCATE staging.orders;
+2026-12-05 23:48:43.516 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 23:48:46.586 +08 [16436] LOG:  checkpoint complete: wrote 26 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.935 s, sync=0.027 s, total=3.083 s; sync files=27, longest=0.003 s, average=0.001 s; distance=222 kB, estimate=3854 kB; lsn=0/10053718, redo lsn=0/100536C0
+2026-12-05 23:58:43.618 +08 [16436] LOG:  checkpoint starting: time
+2026-12-05 23:58:49.776 +08 [16436] LOG:  checkpoint complete: wrote 54 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=6.012 s, sync=0.060 s, total=6.170 s; sync files=55, longest=0.005 s, average=0.002 s; distance=423 kB, estimate=3511 kB; lsn=0/100BD5D8, redo lsn=0/100BD548
+2026-12-06 00:03:43.790 +08 [16436] LOG:  checkpoint starting: time
+2026-12-06 00:03:43.955 +08 [16436] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.114 s, sync=0.007 s, total=0.168 s; sync files=1, longest=0.006 s, average=0.006 s; distance=1 kB, estimate=3160 kB; lsn=0/100BDC78, redo lsn=0/100BDC20
+2026-12-06 00:18:44.009 +08 [16436] LOG:  checkpoint starting: time
+2026-12-06 00:18:50.340 +08 [16436] LOG:  checkpoint complete: wrote 54 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=6.178 s, sync=0.062 s, total=6.339 s; sync files=63, longest=0.004 s, average=0.001 s; distance=485 kB, estimate=2893 kB; lsn=0/10137228, redo lsn=0/10137198
+2026-12-06 00:23:43.395 +08 [16436] LOG:  checkpoint starting: time
+2026-12-06 00:23:48.343 +08 [16436] LOG:  checkpoint complete: wrote 43 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.850 s, sync=0.068 s, total=4.952 s; sync files=40, longest=0.010 s, average=0.002 s; distance=281 kB, estimate=2631 kB; lsn=0/1017D658, redo lsn=0/1017D600
+2026-12-06 00:28:43.400 +08 [16436] LOG:  checkpoint starting: time
+2026-12-06 00:28:52.486 +08 [16436] LOG:  checkpoint complete: wrote 78 buffers (0.5%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=8.985 s, sync=0.052 s, total=9.091 s; sync files=55, longest=0.004 s, average=0.001 s; distance=605 kB, estimate=2429 kB; lsn=0/10214E50, redo lsn=0/10214DC0
+2026-12-06 00:33:43.572 +08 [16436] LOG:  checkpoint starting: time
+2026-12-06 00:33:43.758 +08 [16436] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.153 s, sync=0.003 s, total=0.204 s; sync files=1, longest=0.003 s, average=0.003 s; distance=6 kB, estimate=2186 kB; lsn=0/10216660, redo lsn=0/10216608
+2026-12-06 15:05:44.421 +08 [16436] LOG:  checkpoint starting: time
+2026-12-06 15:05:44.944 +08 [16436] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.136 s, sync=0.019 s, total=0.544 s; sync files=1, longest=0.017 s, average=0.017 s; distance=2 kB, estimate=1968 kB; lsn=0/10216FA0, redo lsn=0/10216F48
+2026-12-06 15:10:44.970 +08 [16436] LOG:  checkpoint starting: time
+2026-12-06 15:10:45.343 +08 [16436] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.335 s, sync=0.004 s, total=0.384 s; sync files=2, longest=0.002 s, average=0.002 s; distance=17 kB, estimate=1773 kB; lsn=0/1021B728, redo lsn=0/1021B6D0
+2026-12-06 15:47:12.564 +08 [11012] LOG:  could not reserve shared memory region (addr=000002362AAD0000) for child 0000000000001678: error code 487
+2026-12-07 14:07:29.813 +08 [11012] LOG:  background worker "logical replication launcher" (PID 6800) was terminated by exception 0xC000013A
+2026-12-07 14:07:29.813 +08 [11012] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-07 14:07:29.824 +08 [11012] LOG:  terminating any other active server processes
+2026-12-07 14:07:30.633 +08 [11012] LOG:  received fast shutdown request
+^C2026-12-07 14:44:05.023 +08 [4424] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-07 14:44:05.061 +08 [4424] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-07 14:44:05.062 +08 [4424] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-07 14:44:05.351 +08 [12124] LOG:  database system was interrupted; last known up at 2026-12-06 15:10:45 +08
+2026-12-07 14:44:15.100 +08 [12124] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-07 14:44:15.119 +08 [12124] LOG:  redo starts at 0/1021B6D0
+2026-12-07 14:44:15.120 +08 [12124] LOG:  invalid record length at 0/1021B7D8: expected at least 24, got 0
+2026-12-07 14:44:15.120 +08 [12124] LOG:  redo done at 0/1021B7A0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-07 14:44:15.139 +08 [9788] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-07 14:44:15.182 +08 [9788] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.011 s, sync=0.008 s, total=0.046 s; sync files=2, longest=0.006 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/1021B7D8, redo lsn=0/1021B7D8
+2026-12-07 14:44:15.223 +08 [4424] LOG:  database system is ready to accept connections
+2026-12-08 15:21:18.946 +08 [4424] LOG:  WAL writer process (PID 644) was terminated by exception 0xC000013A
+2026-12-08 15:21:18.946 +08 [4424] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-08 15:21:18.960 +08 [4424] LOG:  terminating any other active server processes
+2026-12-08 15:21:19.081 +08 [4424] LOG:  all server processes terminated; reinitializing
+^C2026-12-09 12:43:10.478 +08 [8956] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-09 12:43:10.511 +08 [8956] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-09 12:43:10.512 +08 [8956] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-09 12:43:11.286 +08 [22884] LOG:  database system was interrupted; last known up at 2026-12-07 14:44:15 +08
+2026-12-09 12:43:21.344 +08 [22884] LOG:  syncing data directory (fsync), elapsed time: 10.05 s, current path: ./base/5/4159
+2026-12-09 12:43:21.779 +08 [22884] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-09 12:43:21.794 +08 [22884] LOG:  redo starts at 0/1021B850
+2026-12-09 12:43:21.795 +08 [22884] LOG:  invalid record length at 0/1021B888: expected at least 24, got 0
+2026-12-09 12:43:21.795 +08 [22884] LOG:  redo done at 0/1021B850 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-09 12:43:21.811 +08 [15352] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-09 12:43:21.839 +08 [15352] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.005 s, total=0.030 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/1021B888, redo lsn=0/1021B888
+2026-12-09 12:43:21.859 +08 [8956] LOG:  database system is ready to accept connections
+2026-12-09 12:55:43.314 +08 [8956] LOG:  client backend (PID 8312) was terminated by exception 0xC000013A
+2026-12-09 12:55:43.314 +08 [8956] DETAIL:  Failed process was running: SELECT o.product_id, o.quantity, o.status, c.name, c.city
+	FROM orders as o
+	LEFT JOIN customers AS c ON c.customer_id = o.customer_id
+2026-12-09 12:55:43.314 +08 [8956] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-09 12:55:43.320 +08 [8956] LOG:  terminating any other active server processes
+2026-12-09 12:56:42.857 +08 [5452] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-09 12:56:42.870 +08 [5452] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-09 12:56:42.870 +08 [5452] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-09 12:56:43.081 +08 [9240] LOG:  database system was interrupted; last known up at 2026-12-09 12:43:21 +08
+2026-12-09 12:56:45.514 +08 [9240] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-09 12:56:45.538 +08 [9240] LOG:  redo starts at 0/1021B900
+2026-12-09 12:56:45.539 +08 [9240] LOG:  invalid record length at 0/1021B938: expected at least 24, got 0
+2026-12-09 12:56:45.539 +08 [9240] LOG:  redo done at 0/1021B900 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-09 12:56:45.566 +08 [20592] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-09 12:56:45.611 +08 [20592] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.015 s, sync=0.008 s, total=0.048 s; sync files=2, longest=0.004 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/1021B938, redo lsn=0/1021B938
+2026-12-09 12:56:45.648 +08 [5452] LOG:  database system is ready to accept connections
+2026-12-09 12:57:37.456 +08 [5452] LOG:  client backend (PID 18720) was terminated by exception 0xC000013A
+2026-12-09 12:57:37.456 +08 [5452] DETAIL:  Failed process was running: SELECT o.product_id, o.quantity, o.status, c.name, c.city
+	FROM orders as o
+	RIGHT JOIN customers AS c ON c.customer_id = o.customer_id
+2026-12-09 12:57:37.456 +08 [5452] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-09 12:57:37.457 +08 [5452] LOG:  terminating any other active server processes
+2026-12-09 12:58:23.043 +08 [10204] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-09 12:58:23.053 +08 [10204] LOG:  listening on IPv6 address "::1", port 15432
+2026-12-09 12:58:23.053 +08 [10204] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-12-09 12:58:23.292 +08 [12668] LOG:  database system was interrupted; last known up at 2026-12-09 12:56:45 +08
+2026-12-09 12:58:24.878 +08 [12668] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-09 12:58:24.892 +08 [12668] LOG:  redo starts at 0/1021B9B0
+2026-12-09 12:58:24.892 +08 [12668] LOG:  invalid record length at 0/1021B9E8: expected at least 24, got 0
+2026-12-09 12:58:24.892 +08 [12668] LOG:  redo done at 0/1021B9B0 system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.00 s
+2026-12-09 12:58:24.911 +08 [17512] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-09 12:58:24.939 +08 [17512] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.010 s, sync=0.005 s, total=0.031 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/1021B9E8, redo lsn=0/1021B9E8
+2026-12-09 12:58:24.966 +08 [10204] LOG:  database system is ready to accept connections
+2026-12-09 13:01:05.673 +08 [19248] ERROR:  syntax error at or near "GROUP" at character 172
+2026-12-09 13:01:05.673 +08 [19248] STATEMENT:  SELECT o.product_id, o.quantity, o.status, c.name, c.city
+	FROM orders as o
+	LEFT JOIN customers AS c ON c.customer_id = o.customer_id
+	WHERE quantity = 1
+	ORDER BY city
+	GROUP BY product_id
+2026-12-09 13:01:43.826 +08 [19928] ERROR:  column "o.quantity" must appear in the GROUP BY clause or be used in an aggregate function at character 22
+2026-12-09 13:01:43.826 +08 [19928] STATEMENT:  SELECT o.product_id, o.quantity, o.status, c.name, c.city
+	FROM orders as o
+	LEFT JOIN customers AS c ON c.customer_id = o.customer_id
+	WHERE quantity = 1
+	GROUP BY product_id
+2026-12-09 13:02:49.052 +08 [13756] ERROR:  column o.quantity_id does not exist at character 180
+2026-12-09 13:02:49.052 +08 [13756] HINT:  Perhaps you meant to reference the column "o.quantity".
+2026-12-09 13:02:49.052 +08 [13756] STATEMENT:  SELECT o.product_id, o.quantity, o.status, c.name, c.city
+	FROM orders as o
+	LEFT JOIN customers AS c ON c.customer_id = o.customer_id
+	WHERE quantity = 1
+	GROUP BY o.product_id, o.quantity_id
+2026-12-09 13:03:22.564 +08 [9444] ERROR:  column "o.status" must appear in the GROUP BY clause or be used in an aggregate function at character 34
+2026-12-09 13:03:22.564 +08 [9444] STATEMENT:  SELECT o.product_id, o.quantity, o.status, c.name, c.city
+	FROM orders as o
+	LEFT JOIN customers AS c ON c.customer_id = o.customer_id
+	WHERE quantity = 1
+	GROUP BY o.product_id, o.quantity
+2026-12-09 13:03:56.180 +08 [2384] ERROR:  column "c.name" must appear in the GROUP BY clause or be used in an aggregate function at character 44
+2026-12-09 13:03:56.180 +08 [2384] STATEMENT:  SELECT o.product_id, o.quantity, o.status, c.name, c.city
+	FROM orders as o
+	LEFT JOIN customers AS c ON c.customer_id = o.customer_id
+	WHERE quantity = 1
+	GROUP BY o.product_id, o.quantity, o.status
+2026-12-10 22:33:30.880 +08 [10204] LOG:  background worker "logical replication launcher" (PID 4456) was terminated by exception 0xC000013A
+2026-12-10 22:33:30.880 +08 [10204] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-12-10 22:33:30.884 +08 [10204] LOG:  terminating any other active server processes

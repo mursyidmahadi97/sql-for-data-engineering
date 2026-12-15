@@ -1,0 +1,30 @@
+2026-11-15 08:32:51.846 +08 [12224] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 08:32:51.858 +08 [12224] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 08:32:51.859 +08 [12224] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 08:32:52.082 +08 [13684] LOG:  database system was interrupted; last known up at 2026-11-15 00:52:17 +08
+2026-11-15 08:32:57.986 +08 [13684] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-15 08:32:57.999 +08 [13684] LOG:  redo starts at 0/1CC00F0
+2026-11-15 08:32:58.000 +08 [13684] LOG:  invalid record length at 0/1CC0128: expected at least 24, got 0
+2026-11-15 08:32:58.000 +08 [13684] LOG:  redo done at 0/1CC00F0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-15 08:32:58.016 +08 [7900] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-15 08:32:58.050 +08 [7900] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.006 s, total=0.037 s; sync files=2, longest=0.004 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/1CC0128, redo lsn=0/1CC0128
+2026-11-15 08:32:58.093 +08 [12224] LOG:  database system is ready to accept connections
+2026-11-15 08:39:37.393 +08 [12224] LOG:  received fast shutdown request
+2026-11-15 08:39:37.400 +08 [12224] LOG:  aborting any active transactions
+2026-11-15 08:39:37.456 +08 [12224] LOG:  background worker "logical replication launcher" (PID 3092) exited with exit code 1
+2026-11-15 08:39:37.487 +08 [7900] LOG:  shutting down
+2026-11-15 08:39:37.491 +08 [7900] LOG:  checkpoint starting: shutdown immediate
+2026-11-15 08:39:37.543 +08 [7900] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.011 s, sync=0.001 s, total=0.054 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=0 kB; lsn=0/1CC01D8, redo lsn=0/1CC01D8
+2026-11-15 08:39:37.602 +08 [12224] LOG:  database system is shut down
+2026-11-15 08:41:34.476 +08 [10208] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-15 08:41:34.488 +08 [10208] LOG:  listening on IPv6 address "::1", port 15432
+2026-11-15 08:41:34.488 +08 [10208] LOG:  listening on IPv4 address "127.0.0.1", port 15432
+2026-11-15 08:41:34.698 +08 [6940] LOG:  database system was shut down at 2026-11-15 08:39:37 +08
+2026-11-15 08:41:34.735 +08 [10208] LOG:  database system is ready to accept connections
+2026-11-15 08:42:11.227 +08 [10208] LOG:  received fast shutdown request
+2026-11-15 08:42:11.231 +08 [10208] LOG:  aborting any active transactions
+2026-11-15 08:42:11.302 +08 [10208] LOG:  background worker "logical replication launcher" (PID 9660) exited with exit code 1
+2026-11-15 08:42:11.310 +08 [444] LOG:  shutting down
+2026-11-15 08:42:11.312 +08 [444] LOG:  checkpoint starting: shutdown immediate
+2026-11-15 08:42:11.363 +08 [444] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.018 s, sync=0.004 s, total=0.052 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1CC0288, redo lsn=0/1CC0288
+2026-11-15 08:42:11.400 +08 [10208] LOG:  database system is shut down

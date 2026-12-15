@@ -1,0 +1,1 @@
+SELECT (SELECT COUNT(COALESCE(, 0)) FROM customers) AS customers, (SELECT COUNT(COALESCE(order_id, 0)) FROM orders) AS orders
